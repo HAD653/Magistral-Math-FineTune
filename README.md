@@ -1,10 +1,10 @@
-# 🎓 Magistral Math: Efficient Reasoning on SLMs
+# Magistral Math: Efficient Reasoning on SLMs
 
 > **Full Fine-Tuning pipeline for Qwen3-1.7B on high-quality synthetic math datasets.**
 
 This repository contains the research code used to create **[Qwen3-1.7B-Magistral-Math](https://huggingface.co/HAD653/qwen3-1.7b-magistral-math)**, a Small Language Model (SLM) specialized in mathematical reasoning using a "Chain-of-Thought" approach.
 
-## 🚀 Project Overview
+## Project Overview
 
 The goal of this project was to demonstrate that a small model (< 2B parameters) can achieve strong reasoning capabilities without relying on LoRA adapters, by using a **Data-Centric approach**.
 
@@ -13,7 +13,7 @@ The goal of this project was to demonstrate that a small model (< 2B parameters)
 * **Infrastructure:** Unsloth on NVIDIA RTX 4090 (RunPod)
 * **Cost Efficiency:** Total R&D cost < $25.
 
-## 🧠 The "Magistral" Approach
+## The "Magistral" Approach
 
 Instead of training on raw datasets, the data was curated and restructured using a strong Teacher Model (GPT-OSS-120B) to enforce a strict reasoning format:
 
@@ -21,7 +21,7 @@ Instead of training on raw datasets, the data was curated and restructured using
 2.  **Reasoning:** Step-by-step logical derivation.
 3.  **Answer:** Final result.
 
-## 📂 Resources & Links
+## Resources & Links
 
 All artifacts produced during this project are available on Hugging Face:
 
